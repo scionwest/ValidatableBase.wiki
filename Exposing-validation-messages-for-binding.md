@@ -1,6 +1,6 @@
 # Exposing validation messages for binding
 
-Since Portable Class Libraries do not support ObservableCollection<T> types, the internal collection of validation messages is a Dictionary< string, IEnumerable< IValidationMessage > >. The dictionary key is the property name, while the value is a enumerable of messages. You can request a reference to the messages by using the `GetValidationMessages()` method, which returns a dictionary back.
+Since Portable Class Libraries do not support ObservableCollection< T> types, the internal collection of validation messages is a Dictionary< string, IEnumerable< IValidationMessage > >. The dictionary key is the property name, while the value is a enumerable of messages. You can request a reference to the messages by using the `GetValidationMessages()` method, which returns a dictionary back.
 
 If you want to data-bind in a WPF or Universal App to the validation message collection, you must expose it as an ObservableCollection<T> so that the view can be updated as messages come and go. To do this, you can subscribe to the `ValidationChanged` event and updated a collection of validation messages in your view model as they are changed in the underlying model.
 
