@@ -13,8 +13,7 @@
 
 **Advanced Validation**
 
-- Custom model validation without Attributes
-    - Coming soon...
+- [[Custom model validation without Attributes|https://github.com/scionwest/ValidatableBase/wiki/Custom-model-validation-without-Attributes]]
 - Validation injection
     - Coming soon...
 - Conditionally validate model properties
