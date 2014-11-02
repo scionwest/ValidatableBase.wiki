@@ -44,6 +44,6 @@ If you want to create a new dictionary containing an observable collection, you 
 
 You can condense this down to a single line.
 
-this.ValidationMessages = this.AppUser.GetValidationMessages().ConvertValidationMessagesToObservable();
+    this.ValidationMessages = this.AppUser.GetValidationMessages().ConvertValidationMessagesToObservable();
 
 The ideal method however is to handle the `ValidationChanged` event and swap out the value as shown above.
