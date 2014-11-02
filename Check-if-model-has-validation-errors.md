@@ -65,3 +65,7 @@ It is also guaranteed that the collection will always contain the keys associate
     }
 
 Since the Password property has validation rule attributes, you won't need to check if the key exists. The `ValidatableBase` class takes care of ensuring a key is always present for each property that validation is performed on. The keys are generated upon instancing the object, so you can safely access them (or bind) to them immediately.
+
+Lastly, just like the `HasValidationMessages` method, the `GetValidationMessages` contains an optional parameter for specifying what property you want the messages for.
+
+    var failures = this.AppUser.GetValidationMessages("Email");
