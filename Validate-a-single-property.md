@@ -40,4 +40,4 @@ Another option is to have the model self-validate. This is the safest method, as
         }
     }
 
-Now every-time the property is changed, the validation logic will run. Your view model can be notified of validation change made to the model via [[handling the `ValidationChanged`|https://github.com/scionwest/ValidatableBase/wiki/Receive-validation-changed-event-notifications]] event or it can just [[check upon saving|https://github.com/scionwest/ValidatableBase/wiki/Check-if-model-has-validation-errors]] if there are validation messages or not.
+Now every-time the property is changed, the validation logic will run. Your view model can be notified of validation changes made to the model via [[handling the `ValidationChanged`|https://github.com/scionwest/ValidatableBase/wiki/Receive-validation-changed-event-notifications]] event or it can just [[check upon saving|https://github.com/scionwest/ValidatableBase/wiki/Check-if-model-has-validation-errors]] if there are validation messages or not.
