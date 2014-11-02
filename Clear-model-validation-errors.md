@@ -1,6 +1,6 @@
 # Clear model validation errors
 
-Just like we have the [[ability to see what validation messages a model|https://github.com/scionwest/ValidatableBase/wiki/Check-if-model-has-validation-errors] has, we have the option to clear them out.
+Just like we have the [[ability to see what validation messages a model|https://github.com/scionwest/ValidatableBase/wiki/Check-if-model-has-validation-errors]] has, we have the option to clear them out.
 
 ### Clearing all messages.
 
