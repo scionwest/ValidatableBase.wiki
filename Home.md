@@ -14,7 +14,8 @@
 **Advanced Validation**
 
 - [[Custom model validation without Attributes|https://github.com/scionwest/ValidatableBase/wiki/Custom-model-validation-without-Attributes]]
-- Validation injection
+- [[Validation injection|https://github.com/scionwest/ValidatableBase/wiki/Validation-injection]
+- Validation proxies
     - Coming soon...
 - Receive validation changed event notifications
     - Coming soon...
