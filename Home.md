@@ -2,7 +2,7 @@
  
 **Validation Basics**
 
-- Basic model validation with Attributes
+- [[Basic model validation with Attributes|BasicModelValidationWithAttributes]]
     - Coming soon...
 - Model validation with Attributes & custom method delegates
     - Coming soon...
