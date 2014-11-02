@@ -7,6 +7,7 @@
 - [[Check if model has validation errors|https://github.com/scionwest/ValidatableBase/wiki/Check-if-model-has-validation-errors]]
 - [[Validate a single property|https://github.com/scionwest/ValidatableBase/wiki/Validate-a-single-property]]
 - [[Clear model validation errors|https://github.com/scionwest/ValidatableBase/wiki/Clear-model-validation-errors]]
+- [[Exposing validation messages for binding|https://github.com/scionwest/ValidatableBase/wiki/Exposing-validation-messages-for-binding]]
 - [[Display validation messages on the UI (WPF)|https://github.com/scionwest/ValidatableBase/wiki/Display-validation-messages-on-the-UI-(Universal-Windows-Apps)]]
 - Display validation messages on the UI (MVC)
     - Coming soon...
