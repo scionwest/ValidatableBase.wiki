@@ -18,7 +18,7 @@ Some validation rule attributes support comparison rather than just valid values
             FailureMessage = "You can not withdraw anymore, you must maintain a minimum balance.",
             ValidationMessageType = typeof(ValidationWarningMessage),
             ValidateIfMemberValueIsValid = "Account.IsOpen"]
-        public int CurrentBalance { get; set; }
+        public decimal CurrentBalance { get; set; }
 
         public Bank Account {get;set;}
     }
