@@ -27,4 +27,41 @@ The generic method works just like the non-generic. If you invoke it parameterle
     this.AppUser.ValidateAll();
     bool validationFailed = this.AppUser.HasValidationMessages<ValidationWarningMessage>("Email");
 
-You can conditionally perform actions based on what validation messages the object contains. If you have a need for additional validation messages, you can create them by implementing `IValidationMessage`
+### Handling validation errors
+You can conditionally perform actions based on what validation messages the object contains and what property the message is associated with. 
+
+In this example, we perform validation, then check if there are any validation messages at all. If there are, we fetch all of the messages and check them using the `GetValidationMessages()` method. This method will return a Dictionary with the Key representing the property name. The values will be a collection of validation failure messages.
+
+    this.AppUser.ValidateAll();
+    if (this.AppUser.HasValidationMessages<ValidationErrorMessage>())
+    {
+        Dictionary<string, IEnumerable<IValidationMessage>> failures = this.AppUser.GetValidationMessages();
+
+        if (failures.ContainsKey("Password"))
+        {
+            // Do something.
+        }
+        else if (failures.ContainsKey("Email"))
+        {
+            // Do something
+        }
+
+        // Otherwise we don't care about the other properties. Ignore.
+    }
+
+If you have a need for additional validation messages, you can create them by implementing `IValidationMessage`
+
+It is also guaranteed that the collection will always contain the keys associated to all of the properties that have validation attributes. So you can also do something like this:
+
+    this.AppUser.ValidateAll();
+    if (this.AppUser.HasValidationMessages<ValidationErrorMessage>("Email"))
+    {
+        Dictionary<string, IEnumerable<IValidationMessage>> failures = this.AppUser.GetValidationMessages();
+
+        foreach(var message in failures["Password"])
+        {
+            // Log failure to database.
+        }
+    }
+
+Since the Password property has validation rule attributes, you won't need to check if the key exists. The `ValidatableBase` class takes care of ensuring a key is always present for each property that validation is performed on. The keys are generated upon instancing the object, so you can safely access them (or bind) to them immediately.
