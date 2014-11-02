@@ -17,7 +17,7 @@
 - [[Validation injection|https://github.com/scionwest/ValidatableBase/wiki/Validation-injection]]
 - [[Validation proxies|https://github.com/scionwest/ValidatableBase/wiki/Validation-proxies]]
 - [[Receive validation changed event notifications|https://github.com/scionwest/ValidatableBase/wiki/Receive-validation-changed-event-notifications]]
-- Conditionally perform validation
+- [[Conditionally perform validation with sibling or nested properties|https://github.com/scionwest/ValidatableBase/wiki/Conditionally-perform-validation-on-sibling-or-nested-properties]]
 
 **Supported Validation Rule Attributes**
 
