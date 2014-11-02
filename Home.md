@@ -17,8 +17,7 @@
 - [[Validation injection|https://github.com/scionwest/ValidatableBase/wiki/Validation-injection]]
 - [[Validation proxies|https://github.com/scionwest/ValidatableBase/wiki/Validation-proxies]]
 - [[Receive validation changed event notifications|https://github.com/scionwest/ValidatableBase/wiki/Receive-validation-changed-event-notifications]]
-- Perform in-scope validation. (Instance rule & validate within a method)
-    - Coming soon...
+- Conditionally perform validation
 
 **Supported Validation Rule Attributes**
 
