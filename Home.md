@@ -5,8 +5,7 @@
 - [[Basic model validation with Attributes|https://github.com/scionwest/ValidatableBase/wiki/Basic-Model-Validation-With-Attributes]]
 - [[Model validation with Attributes & custom method delegates|https://github.com/scionwest/ValidatableBase/wiki/Model-validation-with-attributes-and-custom-method]]
 - [[Check if model has validation errors|https://github.com/scionwest/ValidatableBase/wiki/Check-if-model-has-validation-errors]]
-- Validate a single property
-    - Coming soon...
+- [[Validate a single property|https://github.com/scionwest/ValidatableBase/wiki/Validate-a-single-property]]
 - Clear model validation errors
     - Coming soon...
 - Display validation messages on the UI (WPF)
