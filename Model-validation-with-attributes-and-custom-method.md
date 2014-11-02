@@ -33,3 +33,5 @@ Let's modify our User model from the [[previous document on basic validation|htt
     }
 
 Since the `ValidatePasswordFormat` method is associated to the property via the `ValidateWithCustomHandler` validation rule, we can ensure that the custom validation will run everytime we validate the model.
+
+If you find yourself needing to perform the same kind of custom validation repeatedly, it might be a good candidate for creating a custom validation rule attribute that can be re-used. Using the `ValidationWithCustomHandler` attribute is meant to be used for one-time only validation methods.
