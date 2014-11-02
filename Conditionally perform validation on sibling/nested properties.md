@@ -1,4 +1,4 @@
-# Conditionally perform validation
+# Conditionally perform validation on sibling/nested properties
 
 Often times you will need to perform validation only if another property is valid in some way. An example would be a Password Confirmation property. You don't want to run validation on this property until a Password property has some kind of value assigned to it.
 
