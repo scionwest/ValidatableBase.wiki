@@ -2,7 +2,7 @@
  
 **Validation Basics**
 
-- [[Basic model validation with Attributes|BasicModelValidationWithAttributes]]
+- [[Basic model validation with Attributes|https://github.com/scionwest/ValidatableBase/wiki/Basic-Model-Validation-With-Attributes]]
     - Coming soon...
 - Model validation with Attributes & custom method delegates
     - Coming soon...
