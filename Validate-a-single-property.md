@@ -2,7 +2,7 @@
 
 There are cases where you don't need to perform validation across your entire model. In all of the documentation up to this point, we have used the `ValidateAll()` method on the models. This makes validation really simple when validating your models on save. This can be problematic when performing validation on a single property when a UI element loses focus.
 
-Take for example our User model, which contains an `Email` and a `Password` property. If the we designed the app with a `ValidateAll()` invocation happening when the user tabbed out of the Email textbox, then the password validation would immediately fail. This isn't ideal, because you don't want to prematurely fail UI elements that the user has not had a chance to mess up yet. We can solve this with per-property validation.
+Take for example our User model, which contains an `Email` and a `Password` property. If we designed the app with a `ValidateAll()` invocation happening when the user tabbed out of the Email textbox, then the password validation would immediately fail. This isn't ideal, because you don't want to prematurely fail UI elements that the user has not had a chance to mess up yet. We can solve this with per-property validation.
 
 ### Setting up per-property validation
 
