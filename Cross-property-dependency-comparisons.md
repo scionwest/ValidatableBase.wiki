@@ -2,7 +2,7 @@
 
 # Cross-property dependency comparisons
 
-Some validation rule attributes support comparison rather than just valid values. For instance, we can perform a comparison with a `ValidateNumberIsGreaterThan` rule to ensure a property has a value that is at least equal to another properties value. To demonstrate, lets update our bank and user models.
+Some validation rule attributes support comparison rather than just valid values. For instance, we can perform a comparison with a `ValidateNumberIsGreaterThan` rule to ensure a property has a value that is at least equal to another properties value. To demonstrate, lets create a bank and user model.
 
     public class Bank
     {
