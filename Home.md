@@ -20,7 +20,7 @@
 - [[Receive validation changed event notifications|https://github.com/scionwest/ValidatableBase/wiki/Receive-validation-changed-event-notifications]]
 - [[Conditionally perform validation with sibling or nested properties|https://github.com/scionwest/ValidatableBase/wiki/Conditionally-perform-validation-on-sibling-or-nested-properties]]
 - [[Cross property dependency comparisons|https://github.com/scionwest/ValidatableBase/wiki/Cross-property-dependency-comparisons]]
-- (*NEW*) - [[Intercept Validation|https://github.com/scionwest/ValidatableBase/wiki/Intercept-Validation]]
+- (**NEW**) - [[Intercept Validation|https://github.com/scionwest/ValidatableBase/wiki/Intercept-Validation]]
 
 **Supported Validation Rule Attributes**
 
