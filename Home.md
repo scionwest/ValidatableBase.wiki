@@ -9,6 +9,7 @@
 - [[Clear model validation errors|https://github.com/scionwest/ValidatableBase/wiki/Clear-model-validation-errors]]
 - [[Exposing validation messages for binding|https://github.com/scionwest/ValidatableBase/wiki/Exposing-validation-messages-for-binding]]
 - [[Display validation messages on the UI (WPF)|https://github.com/scionwest/ValidatableBase/wiki/Display-validation-messages-on-the-UI-(Universal-Windows-Apps)]]
+- (**NEW**) - [[Localized Validation Messages|https://github.com/scionwest/ValidatableBase/wiki/Localized-Validation-Messages]]
 - Display validation messages on the UI (MVC)
     - Coming soon...
 
@@ -20,7 +21,7 @@
 - [[Receive validation changed event notifications|https://github.com/scionwest/ValidatableBase/wiki/Receive-validation-changed-event-notifications]]
 - [[Conditionally perform validation with sibling or nested properties|https://github.com/scionwest/ValidatableBase/wiki/Conditionally-perform-validation-on-sibling-or-nested-properties]]
 - [[Cross property dependency comparisons|https://github.com/scionwest/ValidatableBase/wiki/Cross-property-dependency-comparisons]]
-- (**NEW**) - [[Intercept Validation|https://github.com/scionwest/ValidatableBase/wiki/Intercept-Validation]]
+- [[Intercept Validation|https://github.com/scionwest/ValidatableBase/wiki/Intercept-Validation]]
 
 **Supported Validation Rule Attributes**
 
