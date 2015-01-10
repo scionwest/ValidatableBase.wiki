@@ -1,6 +1,6 @@
 # Localization Support
 
-The included Validation Attributes all support localization, allowing your failure messages to be presented to the user in the native language for global applications. In order to provide this in a cross-platform manor (iOS, Android and Windows), localization support must be handled in an abstract manor.
+The included Validation Attributes all support localization, allowing your failure messages to be presented to the user in the native language for global applications. In order to provide this in a cross-platform manor (iOS, Android and Windows), localization support must be handled with a couple levels of indirection.
 
 Without localization, you would manually specify the FailureMessage like this:
 
