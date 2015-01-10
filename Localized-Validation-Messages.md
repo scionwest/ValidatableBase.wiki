@@ -90,3 +90,5 @@ The following demonstrates this:
             this.OnPropertyChanged("Email");
         }
     }
+
+You can create a custom implementation of `IValidationLocalizationService` for iOS and Android apps as well. Just initialize the `ValidationLocalizationFactory` with the Service type for each platform. This allows you to use localized text across all platforms that your app can run on, without making any changes to your models or building custom validation rules per-platform.
